@@ -31,5 +31,8 @@ def predict():
         'live_text': ai_core.gui_state['live_text']
     })
 
+@app.route('/test')
+def test():
+    return {"status": "ok"}
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=False)
